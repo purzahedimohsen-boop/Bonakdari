@@ -1,0 +1,6 @@
+import { mkdir, copyFile } from 'node:fs/promises';
+
+await mkdir('www', { recursive: true });
+await copyFile('index.html', 'www/index.html');
+await copyFile('privacy-policy.html', 'www/privacy-policy.html');
+console.log('Web assets prepared in ./www');
